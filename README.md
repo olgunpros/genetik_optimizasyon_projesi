@@ -44,5 +44,5 @@ Projenin çalışması için bilgisayarınızda **Python 3.x** ve aşağıdaki k
 ### 2. Kurulum
 Projeyi klonlayın:
 ```bash
-git clone [https://github.com/olgunpros/genetik_optimizasyon_projesi.git](https://github.com/olgunpros/genetik_optimizasyon_projesi.git)
-cd genetik_optimizasyon_projesi
+git clone [https://github.com/olgunpros/genetik_optimizasyonu.git](https://github.com/olgunpros/genetik_optimizasyonu.git)
+cd genetik_optimizasyonu
