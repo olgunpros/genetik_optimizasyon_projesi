@@ -2,13 +2,13 @@
 
 Bu proje, **Yapay Zeka Sistemleri** dersi kapsamında, kısıtlı bir optimizasyon problemini çözmek amacıyla **Genetik Algoritma (GA)** kullanılarak geliştirilmiştir. Proje, belirli bir amaç fonksiyonunu, verilen kısıtlar altında maksimize eden en uygun $x_1$ ve $x_2$ değerlerini bulmayı hedefler.
 
-## 👨‍💻 Öğrenci Bilgileri
+##  Öğrenci Bilgileri
 
 * **Adı Soyadı:** Olgun BİNGÖL
 * **Okul Numarası:** 2212729011
 * **Ders:** Yapay Zeka Sistemleri
 
-## 📝 Problem Tanımı
+##  Problem Tanımı
 
 Projede aşağıdaki matematiksel model optimize edilmiştir:
 
@@ -21,7 +21,7 @@ Projede aşağıdaki matematiksel model optimize edilmiştir:
     3.  $x_1 + 0.5x_2 \le 60$
     4.  $x_2 \ge 15$
 
-## ⚙️ Kullanılan Yöntemler ve Algoritma Yapısı
+##  Kullanılan Yöntemler ve Algoritma Yapısı
 
 Bu projede Python dili kullanılarak "sıfırdan" (scratch) bir genetik algoritma kodlanmıştır. Kullanılan temel mekanizmalar şunlardır:
 
@@ -32,7 +32,7 @@ Bu projede Python dili kullanılarak "sıfırdan" (scratch) bir genetik algoritm
 * **Elitizm:** Her jenerasyondaki en iyi 2 birey korunarak bir sonraki nesle aktarılır.
 * **Ceza Yöntemi:** Kısıtları sağlamayan bireylerin uygunluk (fitness) değeri -100 olarak atanarak elenmeleri sağlanır.
 
-## 🚀 Kurulum ve Çalıştırma Yönergeleri
+##  Kurulum ve Çalıştırma Yönergeleri
 
 Projenin kendi bilgisayarınızda çalışması için aşağıdaki adımları izleyebilirsiniz.
 
